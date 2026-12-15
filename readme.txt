@@ -1,5 +1,5 @@
 === AJSB Contact Form ===
-Contributors: indotechsolutions
+Contributors: Shuddha Enterprise
 Tags: contact form, forms, multi-step, conditional logic, file upload
 Requires at least: 6.4
 Tested up to: 7.2
