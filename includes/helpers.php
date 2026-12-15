@@ -11,7 +11,7 @@ if ( ! function_exists( 'ajsb_contact_form_get' ) ) {
 	/**
 	 * Read a key from an array, treating '', null and array() as "not set".
 	 *
-	 * Mirrors the ajs-builder / ajs-slider helper convention.
+	 * Mirrors the ajsb-builder / ajs-slider helper convention.
 	 *
 	 * @param mixed  $settings Array to read from.
 	 * @param string $key      Key to look up.
