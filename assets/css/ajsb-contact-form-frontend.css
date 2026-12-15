@@ -1,0 +1,251 @@
+/* AJSB Contact Form — front-end styles */
+.ajsb-cf {
+	max-width: 100%;
+	margin: 0 0 1.5em;
+	font-family: inherit;
+}
+
+.ajsb-cf *,
+.ajsb-cf *::before,
+.ajsb-cf *::after {
+	box-sizing: border-box;
+}
+
+.ajsb-cf-form {
+	display: block;
+}
+
+/* Responsive grid layout */
+.ajsb-cf-grid {
+	display: grid;
+	gap: 1.1em;
+	margin: 0 0 1.1em;
+}
+
+.ajsb-cf-grid-row {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1em;
+	align-items: start;
+}
+
+.ajsb-cf-grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ajsb-cf-grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ajsb-cf-grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.ajsb-cf-grid-col {
+	display: grid;
+	gap: 1.1em;
+	align-content: start;
+	min-width: 0;
+}
+
+.ajsb-cf-grid-col .ajsb-cf-row {
+	margin-bottom: 0;
+}
+
+@media screen and (max-width: 600px) {
+	.ajsb-cf-grid-row[class*="ajsb-cf-grid-cols-"] {
+		grid-template-columns: 1fr;
+	}
+}
+
+.ajsb-cf-row {
+	margin: 0 0 1.1em;
+	padding: 0;
+}
+
+.ajsb-cf-label {
+	display: block;
+	margin: 0 0 .35em;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.ajsb-cf-asterisk {
+	color: #d63638;
+}
+
+.ajsb-cf-control,
+.ajsb-cf-row input[type="text"],
+.ajsb-cf-row input[type="email"],
+.ajsb-cf-row input[type="url"],
+.ajsb-cf-row input[type="tel"],
+.ajsb-cf-row input[type="password"],
+.ajsb-cf-row input[type="number"],
+.ajsb-cf-row input[type="date"],
+.ajsb-cf-row input[type="color"],
+.ajsb-cf-row input[type="range"],
+.ajsb-cf-row input[type="file"],
+.ajsb-cf-row select,
+.ajsb-cf-row textarea {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	padding: .65em .75em;
+	border: 1px solid #c7c7c7;
+	border-radius: 4px;
+	background: #fff;
+	color: #1d1d1f;
+	font: inherit;
+	line-height: 1.5;
+	transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.ajsb-cf-row textarea {
+	min-height: 8em;
+	resize: vertical;
+}
+
+.ajsb-cf-control:focus,
+.ajsb-cf-row input:focus,
+.ajsb-cf-row select:focus,
+.ajsb-cf-row textarea:focus {
+	outline: none;
+	border-color: #2271b1;
+	box-shadow: 0 0 0 2px rgba(34, 113, 177, .2);
+}
+
+.ajsb-cf-options {
+	display: flex;
+	flex-direction: column;
+	gap: .4em;
+	padding: .35em 0;
+}
+
+.ajsb-cf-option {
+	display: flex;
+	align-items: center;
+	gap: .5em;
+	font-weight: 400;
+	cursor: pointer;
+}
+
+.ajsb-cf-option input {
+	width: auto !important;
+	margin: 0;
+}
+
+.ajsb-cf-error {
+	display: block;
+	margin-top: .3em;
+	color: #d63638;
+	font-size: .9em;
+	min-height: 0;
+}
+
+.ajsb-cf-has-error .ajsb-cf-control,
+.ajsb-cf-has-error input,
+.ajsb-cf-has-error select,
+.ajsb-cf-has-error textarea {
+	border-color: #d63638;
+}
+
+.ajsb-cf-submit,
+.ajsb-cf-row button[type="submit"] {
+	display: inline-block;
+	padding: .7em 1.4em;
+	border: 0;
+	border-radius: 4px;
+	background: #2271b1;
+	color: #fff;
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.ajsb-cf-submit:hover,
+.ajsb-cf-row button[type="submit"]:hover {
+	background: #135e96;
+}
+
+.ajsb-cf-submit:disabled {
+	opacity: .6;
+	cursor: wait;
+}
+
+.ajsb-cf-response {
+	margin: 1em 0 0;
+	padding: 0;
+}
+
+.ajsb-cf-response.is-success {
+	padding: .8em 1em;
+	border-left: 4px solid #00a32a;
+	background: #edfaef;
+	color: #0b5d1c;
+}
+
+.ajsb-cf-response.is-error {
+	padding: .8em 1em;
+	border-left: 4px solid #d63638;
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.ajsb-cf-honeypot {
+	position: absolute !important;
+	left: -9999px !important;
+	width: 1px !important;
+	height: 1px !important;
+	overflow: hidden !important;
+}
+
+.ajsb-cf-progress {
+	height: 6px;
+	margin-bottom: 1.5em;
+	border-radius: 999px;
+	background: #e2e2e2;
+	overflow: hidden;
+}
+
+.ajsb-cf-progress-bar {
+	width: 0;
+	height: 100%;
+	background: #2271b1;
+	transition: width .25s ease;
+}
+
+.ajsb-cf-step {
+	display: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.ajsb-cf-step.is-active {
+	display: block;
+}
+
+.ajsb-cf-step-title {
+	padding: 0 0 .4em;
+	font-size: 1.15em;
+	font-weight: 700;
+}
+
+.ajsb-cf-step-description {
+	margin: 0 0 1em;
+	color: #646970;
+}
+
+.ajsb-cf-step-nav {
+	display: flex;
+	justify-content: space-between;
+	gap: .5em;
+	margin-top: 1em;
+}
+
+.ajsb-cf-step-nav button {
+	padding: .6em 1.2em;
+	border: 1px solid #2271b1;
+	border-radius: 4px;
+	background: transparent;
+	color: #2271b1;
+	font: inherit;
+	cursor: pointer;
+}
+
+.ajsb-cf-step-nav .ajsb-cf-next {
+	background: #2271b1;
+	color: #fff;
+}

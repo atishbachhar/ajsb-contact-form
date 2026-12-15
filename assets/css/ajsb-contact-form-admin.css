@@ -1,0 +1,262 @@
+/* AJSB Contact Form — admin styles */
+.ajsb-cf-wrap .nav-tab-wrapper {
+	margin-bottom: 0;
+}
+
+.ajsb-cf-panel {
+	padding: 1.5em 1.5em .5em;
+	border: 1px solid #c3c4c7;
+	border-top: 0;
+	background: #fff;
+}
+
+.ajsb-cf-title-row label {
+	display: inline-block;
+	margin-right: .5em;
+	font-weight: 600;
+}
+
+.ajsb-cf-tag-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .4em;
+	margin: .8em 0 1em;
+}
+
+.ajsb-cf-tag-button {
+	display: inline-flex;
+	align-items: center;
+	gap: .25em;
+}
+
+.ajsb-cf-tag-button .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.ajsb-cf-form-template {
+	font-family: Consolas, Monaco, monospace !important;
+	line-height: 1.6;
+}
+
+.ajsb-cf-repeatable {
+	width: 100%;
+	max-width: 1100px;
+	border-collapse: collapse;
+	margin-bottom: .75em;
+}
+
+.ajsb-cf-repeatable th,
+.ajsb-cf-repeatable td {
+	padding: .55em .65em .55em 0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.ajsb-cf-repeatable thead th {
+	font-weight: 600;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.ajsb-cf-repeatable input[type="text"],
+.ajsb-cf-repeatable input[type="url"],
+.ajsb-cf-repeatable select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.ajsb-cf-repeatable input,
+.ajsb-cf-repeatable select {
+	font-size: 13px;
+}
+
+.ajsb-cf-filters {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: .6em;
+	margin: 1em 0;
+}
+
+.ajsb-cf-filters input[type="search"] {
+	min-width: 200px;
+}
+
+.ajsb-cf-status {
+	display: inline-block;
+	padding: .2em .6em;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.ajsb-cf-status--unread {
+	background: #dbeafe;
+	color: #1e40af;
+}
+
+.ajsb-cf-status--read {
+	background: #e9e9e9;
+	color: #555;
+}
+
+.ajsb-cf-entry-table th {
+	width: 220px;
+}
+
+.ajsb-cf-entry-table td {
+	word-break: break-word;
+}
+
+/* Grid layout builder */
+.ajsb-cf-grid-builder {
+	max-width: 1100px;
+}
+
+.ajsb-cf-grid-toolbar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: .8em;
+	margin: 1em 0;
+}
+
+.ajsb-cf-grid-rows {
+	display: grid;
+	gap: 1em;
+	margin-bottom: .8em;
+}
+
+.ajsb-cf-grid-empty {
+	margin: 0;
+}
+
+.ajsb-cf-grid-row-editor {
+	padding: 1em;
+	border: 1px solid #c3c4c7;
+	background: #f6f7f7;
+}
+
+.ajsb-cf-grid-row-head {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: .6em;
+	margin-bottom: .8em;
+}
+
+.ajsb-cf-grid-row-title {
+	margin-right: auto;
+	font-size: 14px;
+}
+
+.ajsb-cf-grid-columns-label {
+	display: inline-flex;
+	align-items: center;
+	gap: .35em;
+}
+
+.ajsb-cf-grid-columns {
+	width: auto;
+}
+
+.ajsb-cf-grid-cols {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: .8em;
+}
+
+.ajsb-cf-grid-col-editor {
+	padding: .8em;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.ajsb-cf-grid-col-editor label {
+	display: block;
+	margin-bottom: .4em;
+	font-weight: 600;
+}
+
+.ajsb-cf-grid-col-editor select {
+	width: 100%;
+	min-height: 110px;
+}
+
+.ajsb-cf-grid-preview-wrap {
+	margin-top: 1.5em;
+	padding-top: 1em;
+	border-top: 1px solid #c3c4c7;
+}
+
+.ajsb-cf-grid-preview {
+	padding: 1em;
+	border: 1px dashed #c3c4c7;
+	background: #fff;
+}
+
+.ajsb-cf-grid-preview-row {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: .8em;
+	margin-bottom: .8em;
+}
+
+.ajsb-cf-grid-preview-row:last-child {
+	margin-bottom: 0;
+}
+
+.ajsb-cf-grid-preview-row.ajsb-cf-grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ajsb-cf-grid-preview-row.ajsb-cf-grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ajsb-cf-grid-preview-row.ajsb-cf-grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.ajsb-cf-grid-preview-col {
+	min-height: 2.5em;
+	padding: .6em;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+	font-size: 12px;
+}
+
+.ajsb-cf-grid-preview-chip {
+	display: block;
+	margin: 0 0 .25em;
+	padding: .2em .4em;
+	border-radius: 3px;
+	background: #2271b1;
+	color: #fff;
+}
+
+.ajsb-cf-grid-preview-chip:last-child {
+	margin-bottom: 0;
+}
+
+@media screen and (max-width: 782px) {
+	.ajsb-cf-grid-cols,
+	.ajsb-cf-grid-preview-row[class*="ajsb-cf-grid-cols-"] {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	.ajsb-cf-panel {
+		padding: 1em;
+	}
+
+	.ajsb-cf-repeatable,
+	.ajsb-cf-repeatable tbody,
+	.ajsb-cf-repeatable tr,
+	.ajsb-cf-repeatable td {
+		display: block;
+		width: 100%;
+	}
+
+	.ajsb-cf-repeatable thead {
+		display: none;
+	}
+
+	.ajsb-cf-repeatable td {
+		padding: .3em 0;
+	}
+}
