@@ -1,5 +1,7 @@
 === AJSB Contact Form ===
-Contributors: Shuddha Enterprise
+Contributors: atishbachhar
+Author: Shuddha Coding
+Author URI: https://shuddha.co.in/
 Tags: contact form, forms, multi-step, conditional logic, file upload
 Requires at least: 6.4
 Tested up to: 7.2
